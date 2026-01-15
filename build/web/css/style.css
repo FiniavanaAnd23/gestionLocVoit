@@ -1,0 +1,331 @@
+ * {
+            box-sizing: border-box;
+            }
+
+            html, body {
+                top: 0;
+                bottom: 0;
+                padding: 0;
+                margin: 0;
+                //font-family: Arial, Helvetica, sans-serif;
+                font-size: 15px;
+                color: rgba(0,0,0,.87);
+                font-family: "Montserrat", sans-serif;
+                line-height: 1.8;
+                background-color: #f9f9f9;
+            }
+
+
+            .header {
+                color: white;
+                background-color: brown;
+                height: 17px;
+                padding: 2px;
+            }
+
+            .ppetit {
+                font-size: 12px;
+                margin: 2px;
+            }
+
+            /* Header */
+            ul {
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                overflow: hidden;
+                background-color: #333;
+                position: fixed;
+                top: 0;
+                text-decoration: none;
+                z-index: 500;
+
+
+            }
+
+            li {
+                float: right;
+                text-decoration: none;
+            }
+
+            
+
+            /* Fake image */
+            .fakeimg {
+                width: 100%;
+            }
+
+            /* Left and right */
+           .column.side {
+            width:25%;
+            }
+
+            /* Middle column */
+            .column.middle {
+            width: 75%;
+            }
+ 
+
+            /* button */
+            button {
+            background-color: brown;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            }
+
+            /* Add a card effect for articles */
+            .card1 {
+            background-color: whitesmoke;
+            padding: 50px;
+            margin-top: -20px;
+            margin-bottom: -20px;
+            width: 100%;
+            }
+            
+            .card2 {
+            background-color: white;
+            padding: 50px;
+            margin-top: -4px;
+            width: 100%;
+
+            }
+            
+            .card-center {
+            background-color: white;
+            padding: 50px;
+            //width: 70%;
+            margin-left: 10%;
+            margin-right: 10%;
+            margin-top: 20px;;
+            }
+            
+            .card-center-title {
+            border: 1px solid #ccc;
+            background-color: brown;
+            //width: 70%;
+            margin-left: 10%;
+            margin-right: 10%;
+            margin-top: 20px;;
+            }
+            
+            .card-center-body {
+            border: 1px solid #ccc;
+            background-color: white;
+            padding: 50px;
+            //width: 70%;
+            margin-left: 10%;
+            margin-right: 10%;
+            margin-top: -15px;
+            
+            }
+
+            div.gallery {
+            border: 1px solid #ccc;
+            width: 300px;
+
+            }
+
+            div.gallery:hover {
+            border: 1px solid #777;
+            }
+
+            div.gallery img {
+            width: 100%;
+            height: auto;
+            }
+
+            p.desc {
+            text-align: left;
+            color: brown;
+            }
+
+            div.desc {
+            padding: 2px;
+            text-align: left;
+            }
+            
+            
+
+            div.gallery_1 {
+            margin: 5px;
+            border: 1px solid #ccc;
+            float: left;
+            width: 150px;
+            }
+
+            div.gallery_2 {
+            margin: 5px;
+            border: 1px solid #ccc;
+            float: left;
+            width: 150px;
+            }
+            
+            div.gallery_2 img {
+            width: 100%;
+            height: auto;
+            border: 3px solid #777;
+            }
+            
+            div.gallery_1:hover {
+            border: 1px solid #777;
+            }
+
+            div.gallery_1 img {
+            width: 100%;
+            height: auto;
+            }
+
+            div.desc_1 {
+            padding: 15px;
+            text-align: center;
+            }
+            
+
+            /* image flip card */
+            .flip-card {
+            background-color: transparent;
+            width: 350px;
+            height: 200px;
+            perspective: 1000px;
+            }
+
+            .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+            box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+            }
+
+            .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+            }
+
+            .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            }
+
+            .flip-card-front {
+            background-color: #bbb;
+            color: black;
+            }
+
+            .flip-card-back {
+            background-color: brown;
+            color: white;
+            transform: rotateY(180deg);
+            }
+
+            /* Create three equal columns that floats next to each other */
+            .column_two {
+            float: left;
+            width: 50%;
+            padding: 15px;
+            }
+
+            .column_three {
+            position: relative;
+            float: left;
+            width: 33.33%;
+            padding: 15px;
+            }
+
+            .column_four {
+            float: left;
+            width: 25%;
+            padding: 15px;
+            }
+            
+            .column_five {
+            float: left;
+            width: 20%;
+            padding: 15px;
+            }
+/*
+            input[type=text] {
+            height: 40px;
+            width: 55%;
+            padding: 8px 16px;
+            margin: 8px 0;
+            margin-left: 20%;
+            margin-right: 0px;
+            box-sizing: border-box;
+            border-radius: 4px;
+            resize: vertical;
+            }
+            input[type=email] {
+            height: 40px;
+            width: 55%;
+            padding: 8px 16px;
+            margin: 8px 0;
+            margin-left: 20%;
+            margin-right: 0px;
+            box-sizing: border-box;
+            border-radius: 4px;
+            resize: vertical;
+            }
+            
+            input[type=password] {
+
+
+
+
+
+
+
+
+height: 40px;
+            width: 55%;
+            padding: 8px 16px;
+            margin: 8px 0;
+            margin-left: 20%;
+            margin-right: 0px;
+            box-sizing: border-box;
+            border-radius: 4px;
+            resize: vertical;
+            }
+
+            //input[type=text]:focus {
+            //border: 2px solid pink;
+            //}
+*/
+
+
+            /* Clear floats after the columns */
+            .row:after {
+            content: "";
+            display: table;
+            clear: both;
+            }
+
+            /* Responsive layout - makes the three columns stack on top of each 
+            other instead of next to each other */
+            @media screen and (max-width:600px) {
+            .column {
+            width: 100%;
+            }
+            .column_three {
+            width: 100%;
+            }
+            .column_four {
+            width: 100%;
+            }
+            }
+
+            
+            /* button search*/
+            
+            button.btn_1 {
+                position: relative;
+                left: 245px;
+            }
+
+

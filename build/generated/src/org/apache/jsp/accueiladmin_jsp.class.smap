@@ -1,0 +1,16 @@
+SMAP
+accueiladmin_jsp.java
+JSP
+*S JSP
+*F
++ 0 accueiladmin.jsp
+accueiladmin.jsp
++ 1 connectBD.jsp
+connectBD.jsp
+*L
+5,7:53
+5#1,5:59
+11,10:65
+20:75
+11#0,16:76
+*E

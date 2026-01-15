@@ -1,0 +1,12 @@
+SMAP
+clientSupprimer_jsp.java
+JSP
+*S JSP
+*F
++ 0 clientSupprimer.jsp
+clientSupprimer.jsp
+*L
+5,20:45
+26,15:67
+40,7:82
+*E

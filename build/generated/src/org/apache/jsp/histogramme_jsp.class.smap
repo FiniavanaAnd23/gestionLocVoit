@@ -1,0 +1,18 @@
+SMAP
+histogramme_jsp.java
+JSP
+*S JSP
+*F
++ 0 histogramme.jsp
+histogramme.jsp
+*L
+1,5:68
+7,19:15
+25,15:72
+40:87,3
+41,3:90
+44,19:94
+62,2:113
+64,2:115,3
+66,42:121
+*E
